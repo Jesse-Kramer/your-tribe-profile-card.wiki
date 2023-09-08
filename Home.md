@@ -31,6 +31,9 @@ Het JavaScript gedeelte waar ik eerst dacht veel moeite mee te gaan hebben ging 
 
 ## Integreren
 Je kan deze vinden via https://ovenmagnetron.github.io/your-tribe-profile-card/ 
+![image](https://github.com/OvenMagnetron/your-tribe-profile-card/assets/91184609/43abb711-3392-454a-b595-e4ad7beea862)
+![image](https://github.com/OvenMagnetron/your-tribe-profile-card/assets/91184609/f0e3a478-5ad6-4d15-8c04-3b971782cc2e)
+
 
 ## Testen
 Ik heb getest of alles werkte, en dit lijkt allemaal te werken wat erg prettig is.

@@ -16,6 +16,10 @@ Vervolgens heb ik op een groot blad verschillende schetsen gemaakt (Zie hieronde
 Hierna ben ik begonnen met mijn eindschets. Ik heb erbij gezet dat ik gebruik wil maken van Icons om dit wat speelser te maken. Ook heb ik gebruik gemaakt van dik gedrukte en normale tekst. Ook moet er een draai knop komen naast het kaartje om naar de andere kant te kijken.
 ![thumbnail_IMG_7541](https://github.com/OvenMagnetron/your-tribe-profile-card/assets/91184609/577d7ffe-2f3a-4ca0-a2e2-149e7ef2e95c)
 
+Ik heb digitaal nog een klein ontwerp gemaakt van het design via Figma.
+![image](https://github.com/OvenMagnetron/your-tribe-profile-card/assets/91184609/d1139468-0f8d-428d-9431-09bdb99b7522)
+
+
 Ik heb geen breakdown schets gemaakt aangezien er voor mij al duidelijk was wat dikgedrukt, h1 of h2 zou zijn. Dit heb ik weergeven met de stift ipv pen.
 
 ## Bouwen

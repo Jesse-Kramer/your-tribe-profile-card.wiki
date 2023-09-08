@@ -17,8 +17,14 @@ Hierna ben ik begonnen met mijn eindschets. Ik heb erbij gezet dat ik gebruik wi
 ![thumbnail_IMG_7541](https://github.com/OvenMagnetron/your-tribe-profile-card/assets/91184609/577d7ffe-2f3a-4ca0-a2e2-149e7ef2e95c)
 
 ## Bouwen
-Ik ben begonnen met het bouwen van het kaartje. Hiervoor heb ik de fork gemaakt van het kaartje maar ik ben eigenlijk zo goed als van scratch gestart. 
+Ik ben begonnen met het bouwen van het kaartje. Hiervoor heb ik de fork gemaakt van het kaartje maar ik ben eigenlijk zo goed als van scratch gestart. Ik heb echt lekker veel gewerkt met dik gedrukte tekst. Ook heb ik gewerkt met grid. 
+![image](https://github.com/OvenMagnetron/your-tribe-profile-card/assets/91184609/f8d26f67-73b3-41f4-b76b-e380e9a4dc8a)
+
+Het JavaScript gedeelte waar ik eerst dacht veel moeite mee te gaan hebben ging makkelijker dan gedacht. Ik heb het draai knopje ook van kleur laten veranderen bij elke keer dat er gedraait wordt.
+![image](https://github.com/OvenMagnetron/your-tribe-profile-card/assets/91184609/ee8794bb-479b-45f6-a3c8-25b8b2d6e623)
 
 ## Integreren
+Je kan deze vinden via https://ovenmagnetron.github.io/your-tribe-profile-card/ 
 
 ## Testen
+Ik heb getest of alles werkte, en dit lijkt allemaal te werken wat erg prettig is.
